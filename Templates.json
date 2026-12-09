@@ -1,0 +1,24 @@
+{
+  "templates": [
+    {
+      "name": "Trysil REST API",
+      "description": "A REST API server with Trysil.Http: controllers, authentication and OpenAPI.",
+      "folder": "ApiRest"
+    },
+    {
+      "name": "Trysil VCL Application",
+      "description": "A VCL desktop application with Trysil.Binding: a list bound to the entities and a detail form.",
+      "folder": "Vcl"
+    },
+    {
+      "name": "Trysil FMX Application",
+      "description": "A multi-platform FireMonkey application with Trysil.Binding.Fmx.",
+      "folder": "Fmx"
+    },
+    {
+      "name": "Trysil Console Application",
+      "description": "A console application that uses the Trysil ORM: connection, context and a sample entity.",
+      "folder": "Console"
+    }
+  ]
+}
