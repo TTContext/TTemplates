@@ -26,8 +26,12 @@ Add a folder with the project and an entry in `Templates.json`:
 {
   "name": "Trysil Console Application",
   "description": "A console application that uses the Trysil ORM.",
-  "folder": "Console"
+  "folder": "Console",
+  "icon": "AAABAAMAEBAAAAEAIAB..."
 }
 ```
+
+`icon` is an `.ico` file in base64, with images at 16, 32 and 48 pixels. Without
+it the template shows the default icon of the IDE.
 
 The new template appears in File > New > Other the next time the IDE starts.
