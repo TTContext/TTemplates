@@ -1,0 +1,65 @@
+object PersonForm: TPersonForm
+  Left = 0
+  Top = 0
+  BorderStyle = Single
+  Caption = 'Person'
+  ClientHeight = 168
+  ClientWidth = 400
+  Position = MainFormCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object FirstnameLabel: TLabel
+    Position.X = 16.000000000000000000
+    Position.Y = 12.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Firstname'
+    TabOrder = 0
+  end
+  object FirstnameEdit: TEdit
+    TabOrder = 1
+    MaxLength = 100
+    Position.X = 16.000000000000000000
+    Position.Y = 32.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object LastnameLabel: TLabel
+    Position.X = 16.000000000000000000
+    Position.Y = 64.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Lastname'
+    TabOrder = 2
+  end
+  object LastnameEdit: TEdit
+    TabOrder = 3
+    MaxLength = 100
+    Position.X = 16.000000000000000000
+    Position.Y = 84.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object OkButton: TButton
+    Default = True
+    Position.X = 216.000000000000000000
+    Position.Y = 128.000000000000000000
+    TabOrder = 4
+    Text = 'OK'
+    OnClick = OkButtonClick
+  end
+  object CancelButton: TButton
+    Cancel = True
+    ModalResult = 2
+    Position.X = 304.000000000000000000
+    Position.Y = 128.000000000000000000
+    TabOrder = 5
+    Text = 'Cancel'
+  end
+end

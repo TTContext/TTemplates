@@ -22,7 +22,7 @@
     },
     {
       "name": "Trysil FMX Application",
-      "description": "A multi-platform FireMonkey application with Trysil.Binding.Fmx.",
+      "description": "A FireMonkey application with Trysil.Binding.Fmx: a grid bound to the entities and a detail form.",
       "folder": "Fmx",
       "pages": [
         "project",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Trysil DUnitX Tests",
-      "description": "A DUnitX test project on an in-memory SQLite database, with the fixture that creates the schema.",
+      "description": "A DUnitX test project on the chosen database: each test runs in a transaction rolled back at the end.",
       "folder": "Tests",
       "pages": [
         "project",

@@ -1,0 +1,64 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'Persons'
+  ClientHeight = 440
+  ClientWidth = 624
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object ButtonLayout: TLayout
+    Align = Bottom
+    Position.Y = 399.000000000000000000
+    Size.Width = 624.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object NewButton: TButton
+      Position.X = 8.000000000000000000
+      Position.Y = 9.000000000000000000
+      TabOrder = 0
+      Text = 'New'
+      OnClick = NewButtonClick
+    end
+    object EditButton: TButton
+      Position.X = 96.000000000000000000
+      Position.Y = 9.000000000000000000
+      TabOrder = 1
+      Text = 'Edit'
+      OnClick = EditButtonClick
+    end
+    object DeleteButton: TButton
+      Position.X = 184.000000000000000000
+      Position.Y = 9.000000000000000000
+      TabOrder = 2
+      Text = 'Delete'
+      OnClick = DeleteButtonClick
+    end
+  end
+  object PersonsGrid: TStringGrid
+    Align = Client
+    CanFocus = True
+    ClipChildren = True
+    Size.Width = 624.000000000000000000
+    Size.Height = 399.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    Options = [ColumnResize, ColLines, RowLines, RowSelect, AlwaysShowSelection, Tabs, Header, HeaderClick]
+    OnCellDblClick = PersonsGridCellDblClick
+    object IDColumn: TStringColumn
+      Header = 'ID'
+      Size.Width = 60.000000000000000000
+    end
+    object FirstnameColumn: TStringColumn
+      Header = 'Firstname'
+      Size.Width = 250.000000000000000000
+    end
+    object LastnameColumn: TStringColumn
+      Header = 'Lastname'
+      Size.Width = 250.000000000000000000
+    end
+  end
+end
