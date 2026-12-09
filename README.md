@@ -28,9 +28,14 @@ Add a folder with the project and an entry in `Templates.json`:
   "name": "Trysil Console Application",
   "description": "A console application that uses the Trysil ORM.",
   "folder": "Console",
+  "pages": ["project", "database"],
   "icon": "AAABAAMAEBAAAAEAIAB..."
 }
 ```
+
+`pages` lists the pages of the wizard the template uses: `project`, `api`,
+`database`, `log` and `service`. With `api` the Expert creates a REST API
+project; without `pages` every page is shown.
 
 `icon` is an `.ico` file in base64, with images from 16 to 256 pixels (PNG from
 128 pixels up): the gallery draws the largest one. Without it the template
