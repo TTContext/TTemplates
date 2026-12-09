@@ -1,7 +1,7 @@
 # TTemplates
 
-Application templates for Trysil, the Delphi ORM: REST API, VCL, FMX and
-console projects, available in the IDE through the Trysil Expert
+Application templates for Trysil, the Delphi ORM: console, VCL, FMX and
+REST API projects, available in the IDE through the Trysil Expert
 (File > New > Other).
 
 You don't need to clone this repository. The Trysil Expert reads
@@ -13,10 +13,10 @@ the template and creates the project.
 
 | Folder | Project |
 | --- | --- |
-| `ApiRest` | REST API server with `Trysil.Http`: controllers, authentication and OpenAPI |
+| `Console` | console application that uses the Trysil ORM |
 | `Vcl` | VCL desktop application with `Trysil.Binding` |
 | `Fmx` | multi-platform FireMonkey application with `Trysil.Binding.Fmx` |
-| `Console` | console application that uses the Trysil ORM |
+| `ApiRest` | REST API server with `Trysil.Http`: controllers, authentication and OpenAPI |
 
 ## Adding a template
 
