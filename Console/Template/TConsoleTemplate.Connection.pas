@@ -51,6 +51,10 @@ begin
 { TFeature:sqlite }
   FDatabaseExisted := TFile.Exists(DatabasePath);
 { /TFeature:sqlite }
+(* TFeature:mssql
+  TTSqlServerParams.Instance.TrustServerCertificate :=
+    TTSqlServerTrustServerCertificate.Yes;
+*)
   TTFireDACConnectionFactory.Instance.RegisterConnection(
     ConnectionName,
     TTFireDACConnectionParameters.Create(
