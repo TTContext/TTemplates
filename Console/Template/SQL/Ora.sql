@@ -1,3 +1,4 @@
+-- TFeature:ora
 CREATE SEQUENCE PersonsID START WITH 1;
 
 CREATE TABLE Persons(

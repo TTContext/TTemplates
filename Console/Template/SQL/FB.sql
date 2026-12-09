@@ -1,3 +1,4 @@
+-- TFeature:fb
 CREATE SEQUENCE PersonsID;
 
 CREATE TABLE Persons(

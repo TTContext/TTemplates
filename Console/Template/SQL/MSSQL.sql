@@ -1,3 +1,4 @@
+-- TFeature:mssql
 CREATE SEQUENCE PersonsID
   AS int
   START WITH 1

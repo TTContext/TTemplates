@@ -1,3 +1,4 @@
+-- TFeature:fb
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (GEN_ID(PersonsID, 1), 'Jane', 'Smith', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (GEN_ID(PersonsID, 1), 'Michael', 'Johnson', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (GEN_ID(PersonsID, 1), 'Emily', 'Brown', 0);

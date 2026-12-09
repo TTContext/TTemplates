@@ -1,3 +1,4 @@
+-- TFeature:mssql
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXT VALUE FOR PersonsID, 'Jane', 'Smith', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXT VALUE FOR PersonsID, 'Michael', 'Johnson', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXT VALUE FOR PersonsID, 'Emily', 'Brown', 0);

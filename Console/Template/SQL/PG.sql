@@ -1,3 +1,4 @@
+-- TFeature:pg
 CREATE SEQUENCE PersonsID START 1;
 
 CREATE TABLE Persons(

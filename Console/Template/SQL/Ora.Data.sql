@@ -1,3 +1,4 @@
+-- TFeature:ora
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (PersonsID.NEXTVAL, 'Jane', 'Smith', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (PersonsID.NEXTVAL, 'Michael', 'Johnson', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (PersonsID.NEXTVAL, 'Emily', 'Brown', 0);

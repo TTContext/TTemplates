@@ -1,3 +1,4 @@
+-- TFeature:pg
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (nextval('PersonsID'), 'Jane', 'Smith', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (nextval('PersonsID'), 'Michael', 'Johnson', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (nextval('PersonsID'), 'Emily', 'Brown', 0);

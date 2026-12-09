@@ -1,3 +1,4 @@
+-- TFeature:ib
 CREATE GENERATOR PersonsID;
 
 CREATE TABLE Persons(

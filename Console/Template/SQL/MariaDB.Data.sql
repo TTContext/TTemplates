@@ -1,3 +1,4 @@
+-- TFeature:mariadb
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXTVAL(PersonsID), 'Jane', 'Smith', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXTVAL(PersonsID), 'Michael', 'Johnson', 0);
 INSERT INTO Persons (ID, Firstname, Lastname, VersionID) VALUES (NEXTVAL(PersonsID), 'Emily', 'Brown', 0);
