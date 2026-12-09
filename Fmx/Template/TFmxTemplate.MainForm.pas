@@ -163,9 +163,11 @@ begin
   begin
     LID := LPerson.ID;
     FPersistence.Context.Refresh<TPerson>(LPerson);
-    ShowPersonForm(LPerson);
-    LoadPersons;
-    SelectPerson(LID);
+    if ShowPersonForm(LPerson) then
+    begin
+      LoadPersons;
+      SelectPerson(LID);
+    end;
   end;
 end;
 

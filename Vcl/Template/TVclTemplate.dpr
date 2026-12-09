@@ -2,6 +2,7 @@ program TVclTemplate;
 
 uses
   Vcl.Forms,
+  FireDAC.ConsoleUI.Wait,
   FireDAC.VCLUI.Wait,
   TVclTemplate.Connection in 'TVclTemplate.Connection.pas',
 { TFeature:sqlite }

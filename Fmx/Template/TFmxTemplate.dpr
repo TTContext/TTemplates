@@ -3,6 +3,7 @@ program TFmxTemplate;
 uses
   System.StartUpCopy,
   FMX.Forms,
+  FireDAC.ConsoleUI.Wait,
   FireDAC.FMXUI.Wait,
   TFmxTemplate.Connection in 'TFmxTemplate.Connection.pas',
 { TFeature:sqlite }
