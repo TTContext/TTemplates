@@ -19,6 +19,11 @@
       "name": "Trysil Console Application",
       "description": "A console application that uses the Trysil ORM: connection, context and a sample entity.",
       "folder": "Console"
+    },
+    {
+      "name": "Trysil Test Application",
+      "description": "A test entry, to see how the gallery picks up a new template.",
+      "folder": "Test"
     }
   ]
 }
